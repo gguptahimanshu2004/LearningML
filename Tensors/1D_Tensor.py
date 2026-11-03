@@ -6,7 +6,7 @@ print('='*50)
 # W = 0 (not placed) , K = 1 (placed
 import numpy as np
 
-student_1 = np.array([8.1,91,0,1])
+student_1 = np.array([8.1 , 91 , 0 ,1])
 
 print(f'Student 1 Data: {student_1}')
 print(f'Shape : {student_1.shape}')

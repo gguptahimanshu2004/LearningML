@@ -30,7 +30,7 @@ flattened = reshaped_3D.flatten()
 print(f"Flattened: {flattened}")
 print(f"Fllttened array shape : {flattened.shape} ")
 
-# TRanspose
+# Transpose
 
 transpose_array = reshaped_2D.transpose()
 print(f"2D Array : \n{reshaped_2D}")
