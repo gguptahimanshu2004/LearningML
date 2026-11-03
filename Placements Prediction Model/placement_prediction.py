@@ -6,13 +6,13 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler, MinMaxScaler
 
 from sklearn.linear_model import LogisticRegression
-df = pd.read_csv(r"C:/Users/Himanshu/Desktop/himanshu/Learning Pandas/Placements Data/placementdata.csv")
+df = pd.read_csv(r"C:/Users/Himanshu/Desktop/himanshu/CSV Files/placementdata.csv")
 
 
 
 # Data Preprocessing
 
-df = df.iloc[0:100,[1,5,11]]
+df = df.iloc[0:1000,[1,5,11]]
 df["PlacementStatus"]=df["PlacementStatus"].replace({"NotPlaced":0 , "Placed":1})
 df["PlacementStatus"]=df["PlacementStatus"].astype(int)
 print(df)
