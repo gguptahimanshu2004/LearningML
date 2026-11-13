@@ -1,0 +1,47 @@
+[
+    {
+        "student_id": 101,
+        "name": "Aman Sharma",
+        "age": 21,
+        "city": "Delhi",
+        "course": "MCA",
+        "marks": 87,
+        "placed": true
+    },
+    {
+        "student_id": 102,
+        "name": "Rahul Verma",
+        "age": 22,
+        "city": "Lucknow",
+        "course": "BCA",
+        "marks": 76,
+        "placed": false
+    },
+    {
+        "student_id": 103,
+        "name": "Priya Singh",
+        "age": 20,
+        "city": "Jaipur",
+        "course": "MCA",
+        "marks": 92,
+        "placed": true
+    },
+    {
+        "student_id": 104,
+        "name": "Neha Gupta",
+        "age": 21,
+        "city": "Mumbai",
+        "course": "BSc",
+        "marks": 81,
+        "placed": false
+    },
+    {
+        "student_id": 105,
+        "name": "Vikas Yadav",
+        "age": 23,
+        "city": "Kanpur",
+        "course": "MCA",
+        "marks": 68,
+        "placed": true
+    }
+]
