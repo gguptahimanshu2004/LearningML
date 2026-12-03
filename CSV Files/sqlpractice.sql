@@ -67,4 +67,3 @@ from country;
 select avg(CASE WHEN IndepYear < 1945 THEN LifeExpectancy ELSE NULL END) as avgbefore,
        avg(CASE WHEN IndepYear >= 1945 THEN LifeExpectancy ELSE NULL END) as avgafter
 from country;
-

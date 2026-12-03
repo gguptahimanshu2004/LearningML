@@ -11,4 +11,4 @@ for i in range(500,502):
     df = pd.concat([df,temp_df] , ignore_index = True)
 
 print(df.shape)
-df.to_csv('movies2.csv')
+df.to_csv('movies.csv')
